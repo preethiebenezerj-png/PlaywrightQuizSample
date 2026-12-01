@@ -1,0 +1,38 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:create-quiz": "playwright test tests/01-create-quiz.spec.ts",
+    "test:edit-quiz": "playwright test tests/02-edit-quiz.spec.ts",
+    "test:start-quiz": "playwright test tests/03-start-quiz.spec.ts",
+    "test:player": "playwright test tests/04-player-quiz.spec.ts",
+    "test:ci": "CI=true playwright test",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "power-apps",
+    "unquiz"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.4.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
